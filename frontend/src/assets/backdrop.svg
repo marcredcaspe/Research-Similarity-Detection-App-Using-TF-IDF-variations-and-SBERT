@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  Atmospheric backdrop.
+
+  Sits behind content sections at low opacity. Drawn rather than photographed so
+  it ships with the app, costs a few kilobytes, scales to any viewport and needs
+  no network -- the previous build pulled a render-blocking font from a CDN,
+  which is exactly the dependency a defense-room machine cannot rely on.
+
+  The motif is a scattered field of crystalline shards and particles, echoing the
+  vector-space idea the engine is built on: points at varying distances from each
+  other in a dark space.
+-->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900"
+     preserveAspectRatio="xMidYMid slice" role="presentation">
+  <defs>
+    <linearGradient id="shard" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#fdba74" stop-opacity="0.85"/>
+      <stop offset="60%" stop-color="#f97316" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#7c2d12" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="shardCool" x1="0" y1="0" x2="0.6" y2="1">
+      <stop offset="0%" stop-color="#67e8f9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0891b2" stop-opacity="0.06"/>
+    </linearGradient>
+    <radialGradient id="bloom" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#f97316" stop-offset="0" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#f97316" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soften" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="9"/>
+    </filter>
+  </defs>
+
+  <!-- Soft blooms establishing depth -->
+  <g filter="url(#soften)" opacity="0.7">
+    <circle cx="240" cy="180" r="190" fill="url(#bloom)"/>
+    <circle cx="1340" cy="700" r="230" fill="url(#bloom)"/>
+    <circle cx="900" cy="120" r="140" fill="url(#bloom)"/>
+  </g>
+
+  <!-- Large shards -->
+  <g opacity="0.5">
+    <path d="M180 620 L262 380 L318 648 L236 742 Z" fill="url(#shard)"/>
+    <path d="M1290 210 L1372 60 L1424 292 L1336 352 Z" fill="url(#shard)"/>
+    <path d="M700 760 L742 612 L806 800 L748 860 Z" fill="url(#shardCool)"/>
+    <path d="M1020 360 L1078 232 L1120 428 L1054 470 Z" fill="url(#shard)"/>
+    <path d="M430 240 L470 118 L520 286 L466 330 Z" fill="url(#shardCool)"/>
+  </g>
+
+  <!-- Fine particles: a sparse, irregular scatter -->
+  <g fill="#fdba74" opacity="0.55">
+    <circle cx="120" cy="300" r="2.4"/><circle cx="332" cy="168" r="1.6"/>
+    <circle cx="486" cy="466" r="2.8"/><circle cx="604" cy="252" r="1.4"/>
+    <circle cx="768" cy="392" r="2.2"/><circle cx="884" cy="610" r="1.8"/>
+    <circle cx="960" cy="188" r="2.6"/><circle cx="1104" cy="540" r="1.5"/>
+    <circle cx="1232" cy="410" r="2.4"/><circle cx="1400" cy="196" r="1.9"/>
+    <circle cx="1508" cy="560" r="2.7"/><circle cx="268" cy="700" r="1.7"/>
+    <circle cx="398" cy="812" r="2.3"/><circle cx="552" cy="690" r="1.5"/>
+    <circle cx="1046" cy="774" r="2.1"/><circle cx="1290" cy="832" r="1.6"/>
+    <circle cx="72" cy="516" r="1.8"/><circle cx="820" cy="88" r="2.0"/>
+    <circle cx="1180" cy="86" r="1.4"/><circle cx="640" cy="540" r="1.9"/>
+  </g>
+  <g fill="#67e8f9" opacity="0.4">
+    <circle cx="214" cy="430" r="1.8"/><circle cx="522" cy="130" r="2.1"/>
+    <circle cx="702" cy="470" r="1.5"/><circle cx="1002" cy="656" r="2.3"/>
+    <circle cx="1342" cy="290" r="1.7"/><circle cx="1470" cy="714" r="2.0"/>
+    <circle cx="352" cy="576" r="1.4"/><circle cx="880" cy="312" r="1.9"/>
+  </g>
+
+  <!-- Faint connecting lines: the vector-space motif -->
+  <g stroke="#f97316" stroke-width="0.7" opacity="0.18" fill="none">
+    <path d="M120 300 L332 168 L604 252 L820 88"/>
+    <path d="M486 466 L768 392 L960 188"/>
+    <path d="M884 610 L1104 540 L1232 410 L1400 196"/>
+    <path d="M268 700 L398 812 L552 690"/>
+    <path d="M1046 774 L1290 832 L1508 560"/>
+  </g>
+</svg>
