@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 55 64">
+  <!-- The same drawing as src/components/BrandMark.jsx, with two deliberate
+       differences. Colours are literal, because a favicon is fetched outside
+       the document and cannot read CSS custom properties. And the three score
+       marks are dropped, with the viewBox cropped to the C and the lamp: a tab
+       icon renders at 16px, where 2.6-unit marks smear into a smudge and cost
+       the rest of the mark the room it needs to read. Change one, change the
+       other. -->
+  <defs>
+    <linearGradient id="g" gradientUnits="userSpaceOnUse" x1="5" y1="5" x2="52" y2="58">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#c2410c"/>
+    </linearGradient>
+  </defs>
+  <g fill="url(#g)">
+    <path d="M41.64 17.37A20 20 0 1 0 41.64 46.63" fill="none" stroke="url(#g)"
+          stroke-width="10.5" stroke-linecap="butt"/>
+    <path fill-rule="evenodd"
+          d="M37.45 25.63A11.4 11.4 0 1 0 37.45 38.37
+             C39.6 37.8 41 36.8 41.6 35.3
+             L45 35.3 L45 28.7 L41.6 28.7
+             C41 27.2 39.6 26.2 37.45 25.63Z
+             M28 26.92A5.9 5.9 0 0 1 28 37.08A5.9 5.9 0 0 1 28 26.92Z"/>
+    <rect x="44" y="26.2" width="8" height="11.6" rx="2.4"/>
+  </g>
+</svg>
