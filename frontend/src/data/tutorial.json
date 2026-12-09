@@ -1,0 +1,668 @@
+{
+  "student": [
+    {
+      "title": "Home",
+      "intro": "Your starting point. The bar at the top takes you to every page you can use.",
+      "markers": [
+        {
+          "label": "Navigation",
+          "text": "Home, Analyse, Archive and My history: the pages a student uses.",
+          "x": 36.33,
+          "y": 4.5
+        },
+        {
+          "label": "Analyse a proposal",
+          "text": "Starts a similarity check of your proposed study against the archive.",
+          "x": 33.77,
+          "y": 51.57
+        },
+        {
+          "label": "Tutorial",
+          "text": "Opens this tutorial again at any time.",
+          "x": 91.07,
+          "y": 4.5
+        },
+        {
+          "label": "Account menu",
+          "text": "Shows your name and role, and signs you out.",
+          "x": 95.71,
+          "y": 4.5
+        }
+      ]
+    },
+    {
+      "title": "Analyse: enter your proposal",
+      "intro": "Describe the study you plan to propose. The more you write, the more accurate the match.",
+      "markers": [
+        {
+          "label": "Proposed title",
+          "text": "The title of your proposed study, at least 10 characters.",
+          "x": 5.49,
+          "y": 35.21
+        },
+        {
+          "label": "Background and context",
+          "text": "Who is affected, in what setting, and why it matters.",
+          "x": 5.49,
+          "y": 47.56
+        },
+        {
+          "label": "Problem statement",
+          "text": "The specific gap your study addresses.",
+          "x": 52.03,
+          "y": 47.56
+        },
+        {
+          "label": "Run similarity analysis",
+          "text": "Compares your proposal with every study in the archive.",
+          "x": 87.79,
+          "y": 70.2
+        }
+      ]
+    },
+    {
+      "title": "Analyse: read the results",
+      "intro": "The closest studies in the archive, most similar first.",
+      "markers": [
+        {
+          "label": "Result card",
+          "text": "Click a result to open or close its full abstract.",
+          "x": 8.93,
+          "y": 14.31
+        },
+        {
+          "label": "Colour band",
+          "text": "Green: safe to use. Amber: review it first. Red: too close to an existing study.",
+          "x": 8.93,
+          "y": 27.73
+        },
+        {
+          "label": "Similarity score",
+          "text": "How closely this study matches your proposal.",
+          "x": 92.51,
+          "y": 16.56
+        },
+        {
+          "label": "Shared words",
+          "text": "The words your proposal and this study have in common.",
+          "x": 5.49,
+          "y": 34.05
+        }
+      ]
+    },
+    {
+      "title": "Research archive",
+      "intro": "Every study the engine compares against.",
+      "markers": [
+        {
+          "label": "Search",
+          "text": "Type words from a title and press Search.",
+          "x": 3.85,
+          "y": 18.1
+        },
+        {
+          "label": "Research domains",
+          "text": "How the archive is spread across domains. Click a domain to filter, or hide the chart.",
+          "x": 91.06,
+          "y": 24.79
+        },
+        {
+          "label": "Show full abstract",
+          "text": "Opens the full abstract of a study.",
+          "x": 5.49,
+          "y": 91.23
+        }
+      ]
+    },
+    {
+      "title": "My history",
+      "intro": "Every check you have run. Only you can see your own history.",
+      "markers": [
+        {
+          "label": "Past comparison",
+          "text": "Each check, with its date and the method used.",
+          "x": 3.85,
+          "y": 27.79
+        },
+        {
+          "label": "Closest studies",
+          "text": "The studies that matched, with their scores and colour bands.",
+          "x": 5.49,
+          "y": 37.81
+        }
+      ]
+    }
+  ],
+  "faculty": [
+    {
+      "title": "Home",
+      "intro": "Your starting point. The bar at the top takes you to every page you can use.",
+      "markers": [
+        {
+          "label": "Navigation",
+          "text": "The shared pages, plus Add research beside My history: the Faculty feature.",
+          "x": 31.21,
+          "y": 4.5
+        },
+        {
+          "label": "Analyse a proposal",
+          "text": "Starts a similarity check of your proposed study against the archive.",
+          "x": 26.15,
+          "y": 51.57
+        },
+        {
+          "label": "Add research",
+          "text": "Adds a new study to the archive.",
+          "x": 61.27,
+          "y": 51.57
+        },
+        {
+          "label": "Tutorial",
+          "text": "Opens this tutorial again at any time.",
+          "x": 91.07,
+          "y": 4.5
+        },
+        {
+          "label": "Account menu",
+          "text": "Shows your name and role, and signs you out.",
+          "x": 95.71,
+          "y": 4.5
+        }
+      ]
+    },
+    {
+      "title": "Analyse: enter your proposal",
+      "intro": "Describe the study you plan to propose. The more you write, the more accurate the match.",
+      "markers": [
+        {
+          "label": "Proposed title",
+          "text": "The title of your proposed study, at least 10 characters.",
+          "x": 5.49,
+          "y": 41.52
+        },
+        {
+          "label": "Background and context",
+          "text": "Who is affected, in what setting, and why it matters.",
+          "x": 5.49,
+          "y": 53.87
+        },
+        {
+          "label": "Problem statement",
+          "text": "The specific gap your study addresses.",
+          "x": 51.64,
+          "y": 53.87
+        },
+        {
+          "label": "Scoring method",
+          "text": "The method in use, set by an administrator.",
+          "x": 77.56,
+          "y": 15.75
+        },
+        {
+          "label": "Run similarity analysis",
+          "text": "Compares your proposal with every study in the archive.",
+          "x": 87,
+          "y": 76.51
+        }
+      ]
+    },
+    {
+      "title": "Analyse: read the results",
+      "intro": "The closest studies in the archive, most similar first.",
+      "markers": [
+        {
+          "label": "Result card",
+          "text": "Click a result to open or close its full abstract.",
+          "x": 8.93,
+          "y": 14.24
+        },
+        {
+          "label": "Colour band",
+          "text": "Green: safe to use. Amber: review it first. Red: too close to an existing study.",
+          "x": 8.93,
+          "y": 27.66
+        },
+        {
+          "label": "Similarity score",
+          "text": "How closely this study matches your proposal.",
+          "x": 92.51,
+          "y": 16.49
+        },
+        {
+          "label": "Component scores",
+          "text": "The TF-IDF (wording) and SBERT (meaning) scores behind the total.",
+          "x": 5.49,
+          "y": 33.99
+        },
+        {
+          "label": "Score calculation",
+          "text": "Shows or hides the step-by-step calculation of the score.",
+          "x": 49.61,
+          "y": 52
+        }
+      ]
+    },
+    {
+      "title": "Research archive",
+      "intro": "Every study the engine compares against.",
+      "markers": [
+        {
+          "label": "Search",
+          "text": "Type words from a title and press Search.",
+          "x": 3.85,
+          "y": 18.1
+        },
+        {
+          "label": "Recycle bin",
+          "text": "Removed studies, which can be restored for 30 days.",
+          "x": 79.08,
+          "y": 18.28
+        },
+        {
+          "label": "Research domains",
+          "text": "How the archive is spread across domains. Click a domain to filter, or hide the chart.",
+          "x": 91.06,
+          "y": 24.79
+        },
+        {
+          "label": "Show full abstract",
+          "text": "Opens the full abstract of a study.",
+          "x": 5.49,
+          "y": 91.23
+        },
+        {
+          "label": "Edit and Remove",
+          "text": "Edit a study, or move it to the recycle bin.",
+          "x": 89.43,
+          "y": 95.28
+        }
+      ]
+    },
+    {
+      "title": "Add research",
+      "intro": "Add one approved study, or several at once from pasted text or a .txt file.",
+      "markers": [
+        {
+          "label": "One study or several",
+          "text": "Switch to \"Several at once\" to paste many studies or open a .txt file.",
+          "x": 5.49,
+          "y": 24.73
+        },
+        {
+          "label": "Research title",
+          "text": "The full approved title; it must not duplicate an existing study.",
+          "x": 5.49,
+          "y": 37.23
+        },
+        {
+          "label": "Year completed",
+          "text": "Optional.",
+          "x": 5.49,
+          "y": 49.73
+        },
+        {
+          "label": "Abstract",
+          "text": "At least 50 characters.",
+          "x": 5.49,
+          "y": 62.22
+        },
+        {
+          "label": "Save and index",
+          "text": "Saves the study and prepares it for comparisons straight away.",
+          "x": 10.52,
+          "y": 91.13
+        }
+      ]
+    },
+    {
+      "title": "Recycle bin",
+      "intro": "Studies removed from the archive stay here for 30 days before they are deleted for good.",
+      "markers": [
+        {
+          "label": "Removed study",
+          "text": "Each removed study, with who removed it and when it will be deleted.",
+          "x": 5.49,
+          "y": 34.37
+        },
+        {
+          "label": "Restore",
+          "text": "Puts the study back in the archive.",
+          "x": 79.81,
+          "y": 47.47
+        },
+        {
+          "label": "Delete permanently",
+          "text": "Deletes it for good; this cannot be undone.",
+          "x": 89.89,
+          "y": 47.47
+        }
+      ]
+    },
+    {
+      "title": "My history",
+      "intro": "Every check you have run. Only you can see your own history.",
+      "markers": [
+        {
+          "label": "Past comparison",
+          "text": "Each check, with its date and the method used.",
+          "x": 3.85,
+          "y": 27.79
+        },
+        {
+          "label": "Closest studies",
+          "text": "The studies that matched, with their scores and colour bands.",
+          "x": 5.49,
+          "y": 37.81
+        }
+      ]
+    }
+  ],
+  "admin": [
+    {
+      "title": "Home",
+      "intro": "Your starting point. The bar at the top takes you to every page you can use.",
+      "markers": [
+        {
+          "label": "Navigation",
+          "text": "The shared pages, plus Add research, Accounts and Security: the Administrator features.",
+          "x": 25.71,
+          "y": 4.5
+        },
+        {
+          "label": "Analyse a proposal",
+          "text": "Starts a similarity check of your proposed study against the archive.",
+          "x": 26.15,
+          "y": 51.57
+        },
+        {
+          "label": "Add research",
+          "text": "Adds a new study to the archive.",
+          "x": 61.27,
+          "y": 51.57
+        },
+        {
+          "label": "Tutorial",
+          "text": "Opens this tutorial again at any time.",
+          "x": 91.07,
+          "y": 4.5
+        },
+        {
+          "label": "Account menu",
+          "text": "Shows your name and role, and signs you out.",
+          "x": 95.71,
+          "y": 4.5
+        }
+      ]
+    },
+    {
+      "title": "Analyse: enter your proposal",
+      "intro": "Describe the study you plan to propose. The more you write, the more accurate the match.",
+      "markers": [
+        {
+          "label": "Proposed title",
+          "text": "The title of your proposed study, at least 10 characters.",
+          "x": 5.49,
+          "y": 30.99
+        },
+        {
+          "label": "Background and context",
+          "text": "Who is affected, in what setting, and why it matters.",
+          "x": 5.49,
+          "y": 40.4
+        },
+        {
+          "label": "Problem statement",
+          "text": "The specific gap your study addresses.",
+          "x": 51.64,
+          "y": 40.4
+        },
+        {
+          "label": "Scoring method",
+          "text": "Choose any of the seven configurations; the default combines TF-IDF and SBERT.",
+          "x": 73.57,
+          "y": 12
+        },
+        {
+          "label": "Weighting coefficients",
+          "text": "Set the TF-IDF and SBERT weights, or pick 0.6/0.4, 0.5/0.5 or 0.4/0.6.",
+          "x": 7.13,
+          "y": 61.67
+        },
+        {
+          "label": "Anchor study and results",
+          "text": "Track one archived study by its ID, and choose how many results to show.",
+          "x": 57.24,
+          "y": 63.3
+        },
+        {
+          "label": "Run similarity analysis",
+          "text": "Compares your proposal with every study in the archive.",
+          "x": 87,
+          "y": 92.56
+        }
+      ]
+    },
+    {
+      "title": "Analyse: read the results",
+      "intro": "The closest studies in the archive, most similar first.",
+      "markers": [
+        {
+          "label": "Result card",
+          "text": "Click a result to open or close its full abstract.",
+          "x": 8.93,
+          "y": 14.33
+        },
+        {
+          "label": "Colour band",
+          "text": "Green: safe to use. Amber: review it first. Red: too close to an existing study.",
+          "x": 8.93,
+          "y": 27.76
+        },
+        {
+          "label": "Similarity score",
+          "text": "How closely this study matches your proposal.",
+          "x": 92.51,
+          "y": 16.58
+        },
+        {
+          "label": "Component scores",
+          "text": "The TF-IDF (wording) and SBERT (meaning) scores behind the total.",
+          "x": 5.49,
+          "y": 34.08
+        },
+        {
+          "label": "Score calculation",
+          "text": "Shows or hides the step-by-step calculation of the score.",
+          "x": 49.61,
+          "y": 61.66
+        }
+      ]
+    },
+    {
+      "title": "Research archive",
+      "intro": "Every study the engine compares against.",
+      "markers": [
+        {
+          "label": "Search",
+          "text": "Type words from a title and press Search.",
+          "x": 3.85,
+          "y": 15.09
+        },
+        {
+          "label": "Recycle bin",
+          "text": "Removed studies, which can be restored for 30 days.",
+          "x": 79.08,
+          "y": 15.23
+        },
+        {
+          "label": "Research domains",
+          "text": "How the archive is spread across domains. Click a domain to filter, or hide the chart.",
+          "x": 91.06,
+          "y": 20.66
+        },
+        {
+          "label": "Classification method",
+          "text": "Preview the domains under another method; nothing is saved.",
+          "x": 5.49,
+          "y": 24.74
+        },
+        {
+          "label": "Show full abstract",
+          "text": "Opens the full abstract of a study.",
+          "x": 5.49,
+          "y": 83.36
+        },
+        {
+          "label": "Edit and Remove",
+          "text": "Edit a study, or move it to the recycle bin.",
+          "x": 89.43,
+          "y": 86.73
+        }
+      ]
+    },
+    {
+      "title": "Add research",
+      "intro": "Add one approved study, or several at once from pasted text or a .txt file.",
+      "markers": [
+        {
+          "label": "One study or several",
+          "text": "Switch to \"Several at once\" to paste many studies or open a .txt file.",
+          "x": 5.49,
+          "y": 24.73
+        },
+        {
+          "label": "Research title",
+          "text": "The full approved title; it must not duplicate an existing study.",
+          "x": 5.49,
+          "y": 37.23
+        },
+        {
+          "label": "Year completed",
+          "text": "Optional.",
+          "x": 5.49,
+          "y": 49.73
+        },
+        {
+          "label": "Abstract",
+          "text": "At least 50 characters.",
+          "x": 5.49,
+          "y": 62.22
+        },
+        {
+          "label": "Save and index",
+          "text": "Saves the study and prepares it for comparisons straight away.",
+          "x": 10.52,
+          "y": 91.13
+        }
+      ]
+    },
+    {
+      "title": "Recycle bin",
+      "intro": "Studies removed from the archive stay here for 30 days before they are deleted for good.",
+      "markers": [
+        {
+          "label": "Removed study",
+          "text": "Each removed study, with who removed it and when it will be deleted.",
+          "x": 5.49,
+          "y": 34.37
+        },
+        {
+          "label": "Restore",
+          "text": "Puts the study back in the archive.",
+          "x": 79.81,
+          "y": 47.47
+        },
+        {
+          "label": "Delete permanently",
+          "text": "Deletes it for good; this cannot be undone.",
+          "x": 89.89,
+          "y": 47.47
+        }
+      ]
+    },
+    {
+      "title": "My history",
+      "intro": "Every check you have run. Only you can see your own history.",
+      "markers": [
+        {
+          "label": "Past comparison",
+          "text": "Each check, with its date and the method used.",
+          "x": 3.85,
+          "y": 27.79
+        },
+        {
+          "label": "Closest studies",
+          "text": "The studies that matched, with their scores and colour bands.",
+          "x": 5.49,
+          "y": 37.81
+        }
+      ]
+    },
+    {
+      "title": "Accounts",
+      "intro": "Create accounts and decide what each one may do.",
+      "markers": [
+        {
+          "label": "Create a user",
+          "text": "Add an account with a role and a temporary password.",
+          "x": 3.85,
+          "y": 19.68
+        },
+        {
+          "label": "Role",
+          "text": "Change an account's role.",
+          "x": 29.99,
+          "y": 60.14
+        },
+        {
+          "label": "Status",
+          "text": "Disable or re-enable an account. A locked account shows an Unlock button here.",
+          "x": 53.12,
+          "y": 60.33
+        },
+        {
+          "label": "Delete",
+          "text": "Deletes an account after you confirm.",
+          "x": 89.23,
+          "y": 60.33
+        }
+      ]
+    },
+    {
+      "title": "Security: sign-ins",
+      "intro": "Every sign-in attempt, successful or not.",
+      "markers": [
+        {
+          "label": "Sign-in summary",
+          "text": "Totals of successful and failed sign-ins.",
+          "x": 3.85,
+          "y": 28.29
+        },
+        {
+          "label": "Access log",
+          "text": "Every sign-in attempt; filter by outcome. Accounts lock after five failed attempts in a row.",
+          "x": 5.49,
+          "y": 53.79
+        }
+      ]
+    },
+    {
+      "title": "Security: account activity",
+      "intro": "Who changed which account, and whether every study is ready for comparison.",
+      "markers": [
+        {
+          "label": "Account activity",
+          "text": "Accounts added, changed, deleted, locked and unlocked, and by whom.",
+          "x": 5.49,
+          "y": 28.21
+        },
+        {
+          "label": "Index coverage",
+          "text": "Shows that every study has its word index and SBERT vector.",
+          "x": 5.49,
+          "y": 68.44
+        }
+      ]
+    }
+  ]
+}
