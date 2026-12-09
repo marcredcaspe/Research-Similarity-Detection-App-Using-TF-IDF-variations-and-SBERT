@@ -1,0 +1,262 @@
+/*
+ * Design tokens.
+ *
+ * A light, airy theme on a white ground. Orange remains the product identity
+ * and carries the warm wash behind the hero; a cool cyan is used only for the
+ * semantic (SBERT) half of the engine, so the two algorithms read as two
+ * distinct signals wherever they appear together.
+ *
+ * White is the specified background, so the theme does not follow the operating
+ * system preference. A dark palette is retained under an explicit
+ * data-theme="dark" attribute for anyone who wants to switch back.
+ *
+ * No web fonts: the previous stylesheet opened with a render-blocking Google
+ * Fonts @import, which stalls first paint and fails on a machine with no
+ * connection -- a real risk in a defense room. The system stack resolves to
+ * Segoe UI Variable on Windows 11 and SF Pro on macOS.
+ */
+
+:root {
+  /* ── Orange: the brand hue ────────────────────────────────────────── */
+  --orange-50: #fff7ed;
+  --orange-100: #ffedd5;
+  --orange-200: #fed7aa;
+  --orange-300: #fdba74;
+  --orange-400: #fb923c;
+  --orange-500: #f97316;
+  --orange-600: #ea580c;
+  --orange-700: #c2410c;
+  --orange-800: #9a3412;
+  --orange-900: #7c2d12;
+  --orange-950: #431407;
+
+  /* ── Cyan: reserved for semantic / SBERT ──────────────────────────── */
+  --cyan-300: #67e8f9;
+  --cyan-400: #22d3ee;
+  --cyan-500: #06b6d4;
+  --cyan-600: #0891b2;
+
+  /* ── Ink: warm-tinted neutrals for the dark ground ────────────────── */
+  --ink-50: #f6f5f4;
+  --ink-100: #e7e4e1;
+  --ink-200: #c4bfba;
+  --ink-300: #9b948d;
+  --ink-400: #736c66;
+  --ink-500: #524c47;
+  --ink-600: #3a3531;
+  --ink-700: #282421;
+  --ink-800: #1a1715;
+  --ink-900: #110f0e;
+  --ink-950: #0a0908;
+
+  /* ── Typography ───────────────────────────────────────────────────── */
+  --font-sans:
+    ui-sans-serif, system-ui, 'Segoe UI Variable Display', 'Segoe UI',
+    -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --font-mono:
+    ui-monospace, 'Cascadia Code', 'SF Mono', Menlo, Consolas,
+    'Liberation Mono', monospace;
+
+  /* Roughly a seventh larger than a typical web scale. The app is read on
+   * desktop monitors at arm's length, and at the smaller scale the pages had
+   * more empty room than content. */
+  --text-2xs: 0.75rem;
+  --text-xs: 0.8125rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.1875rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.625rem;
+  --text-3xl: 2.0625rem;
+  --text-4xl: 2.625rem;
+  --text-5xl: 3.5rem;
+  --text-6xl: 5rem;
+
+  --leading-tight: 1.15;
+  --leading-snug: 1.4;
+  --leading-normal: 1.6;
+  --leading-relaxed: 1.75;
+
+  --tracking-tight: -0.02em;
+  --tracking-tighter: -0.04em;
+  --tracking-wide: 0.02em;
+  --tracking-widest: 0.16em;
+
+  /* ── Spacing ──────────────────────────────────────────────────────── */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-10: 2.5rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-20: 5rem;
+  --space-24: 6rem;
+  --space-32: 8rem;
+
+  /* ── Radii ────────────────────────────────────────────────────────── */
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --radius-xl: 22px;
+  --radius-2xl: 30px;
+  --radius-full: 999px;
+
+  /* ── Motion ───────────────────────────────────────────────────────── */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --duration-fast: 140ms;
+  --duration-base: 240ms;
+  --duration-slow: 420ms;
+
+  --nav-height: 72px;
+  --layout-max: 1560px;
+  --gutter: clamp(1rem, 2.6vw, 2.5rem);
+  /* The navigation bar spans the whole window rather than the content column,
+   * so the brand sits in the top-left corner and the account control in the
+   * top-right one. This is its own, much smaller inset. */
+  --gutter-edge: clamp(0.875rem, 1.2vw, 1.5rem);
+}
+
+/* ── Light: the default ──────────────────────────────────────────────── */
+
+:root,
+:root[data-theme='light'] {
+  color-scheme: light;
+
+  --bg: #ffffff;
+  --bg-elevated: #ffffff;
+  --bg-solid: #ffffff;
+  --bg-sunken: #f7f5f3;
+  --bg-brand-subtle: var(--orange-50);
+  --bg-hover: rgba(249, 115, 22, 0.08);
+
+  --text-primary: var(--ink-900);
+  --text-secondary: #5f574f;
+  --text-muted: #8a827a;
+  --text-on-brand: #ffffff;
+  --text-brand: var(--orange-700);
+  --text-accent: var(--cyan-600);
+
+  /* On a white ground, separation comes from a hairline rather than a glow,
+   * so borders are a tinted ink rather than translucent white. */
+  --border: rgba(26, 23, 21, 0.1);
+  --border-strong: rgba(26, 23, 21, 0.18);
+  --border-brand: rgba(234, 88, 12, 0.32);
+
+  --brand: var(--orange-600);
+  --brand-hover: var(--orange-700);
+  --brand-active: var(--orange-800);
+
+  --shadow-sm: 0 1px 2px rgba(26, 23, 21, 0.05);
+  --shadow-md: 0 2px 6px rgba(26, 23, 21, 0.06), 0 8px 24px rgba(26, 23, 21, 0.05);
+  --shadow-lg: 0 8px 20px rgba(26, 23, 21, 0.07), 0 24px 56px rgba(26, 23, 21, 0.08);
+  --glow-brand: 0 4px 16px rgba(234, 88, 12, 0.22);
+  --glow-brand-strong: 0 8px 28px rgba(234, 88, 12, 0.32);
+
+  --focus-ring: 0 0 0 3px rgba(249, 115, 22, 0.32);
+
+  /* Warm surfaces.
+   *
+   * Brand tint used as a surface rather than as ink: the band down the top of
+   * a panel, the ground under a figure tile, and the pair a large number is
+   * clipped to. Tokens rather than literals because the cream that works on
+   * white inverts to a low-alpha orange on the dark palette -- a hardcoded
+   * #ffedd5 in a component would light up as a cream slab there. */
+  --wash-brand: rgba(255, 237, 213, 0.42);
+  --wash-brand-soft: rgba(255, 247, 237, 0.75);
+  --surface-brand: var(--orange-50);
+  --figure-from: var(--orange-600);
+  --figure-to: var(--orange-800);
+
+  --success: #15803d;
+  --success-surface: #f0fdf4;
+  --warning: #b45309;
+  --warning-surface: #fffbeb;
+  --danger: #b91c1c;
+  --danger-surface: #fef2f2;
+  --info: #0369a1;
+  --info-surface: #f0f9ff;
+
+  /* Score bands, darkened for contrast against white. Red means not safe to
+   * use (too close to an existing study), amber means review it first, green
+   * means safe to use, as the ISO evaluators asked. */
+  --band-very-high: #b91c1c;
+  --band-high: #dc2626;
+  --band-moderate: #d97706;
+  --band-low: #16a34a;
+  --band-minimal: #15803d;
+
+  /* Veils over the background artwork. Near-opaque white: the artwork is a
+   * faint texture on this theme, never a picture competing with the text. */
+  --veil: rgba(255, 255, 255, 0.93);
+  --veil-soft: rgba(255, 255, 255, 0.86);
+}
+
+/* ── Dark: available, but only when explicitly requested ─────────────────
+ *
+ * Kept so the palette can be switched back without rebuilding the theme, and
+ * deliberately not wired to prefers-color-scheme: the interface is specified
+ * on a white ground.
+ */
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+
+  --bg: var(--ink-950);
+  --bg-elevated: rgba(26, 23, 21, 0.72);
+  --bg-solid: var(--ink-900);
+  --bg-sunken: rgba(10, 9, 8, 0.6);
+  --bg-brand-subtle: rgba(249, 115, 22, 0.1);
+  --bg-hover: rgba(249, 115, 22, 0.14);
+
+  --text-primary: #f6f5f4;
+  --text-secondary: #a9a29c;
+  --text-muted: #7d766f;
+  --text-on-brand: #fff;
+  --text-brand: var(--orange-400);
+  --text-accent: var(--cyan-400);
+
+  --border: rgba(255, 255, 255, 0.08);
+  --border-strong: rgba(255, 255, 255, 0.14);
+  --border-brand: rgba(249, 115, 22, 0.38);
+
+  --brand: var(--orange-500);
+  --brand-hover: var(--orange-400);
+  --brand-active: var(--orange-300);
+
+  --wash-brand: rgba(249, 115, 22, 0.12);
+  --wash-brand-soft: rgba(249, 115, 22, 0.07);
+  --surface-brand: rgba(249, 115, 22, 0.09);
+  --figure-from: var(--orange-300);
+  --figure-to: var(--orange-500);
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 16px 48px rgba(0, 0, 0, 0.6);
+  --glow-brand: 0 0 48px rgba(249, 115, 22, 0.3);
+  --glow-brand-strong: 0 0 90px rgba(249, 115, 22, 0.45);
+
+  --focus-ring: 0 0 0 3px rgba(251, 146, 60, 0.45);
+
+  --success: #4ade80;
+  --success-surface: rgba(21, 128, 61, 0.16);
+  --warning: #fbbf24;
+  --warning-surface: rgba(180, 83, 9, 0.18);
+  --danger: #f87171;
+  --danger-surface: rgba(185, 28, 28, 0.18);
+  --info: #38bdf8;
+  --info-surface: rgba(3, 105, 161, 0.18);
+
+  --band-very-high: #f87171;
+  --band-high: #fca5a5;
+  --band-moderate: #fbbf24;
+  --band-low: #4ade80;
+  --band-minimal: #22c55e;
+
+  --veil: rgba(10, 9, 8, 0.82);
+  --veil-soft: rgba(10, 9, 8, 0.58);
+}
