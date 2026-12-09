@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.Python
+build/
+dist/
+
+# Virtual environments
+.venv/
+venv/
+env/
+backend/venv313/
+
+# Django
+*.sqlite3
+*.sqlite3-journal
+*.sqlite3-wal
+*.sqlite3-shm
+staticfiles/
+media/
+
+# Secrets and local configuration
+.env
+.env.local
+
+# Node
+node_modules/
+frontend/dist/
+
+# Model caches
+.cache/
+*.model
+
+# Editors and OS
+.vscode/
+.idea/
+.claude/
+.DS_Store
+Thumbs.db
+
+# Local development account credentials, written by scripts/reset_dev_accounts.py.
+# Never commit this: it holds working passwords for the local database.
+dev-accounts.local.txt
+
+# Backups: database copies, earlier thesis document versions and the
+# pre-overhaul code snapshot (backups/old-code-pre-overhaul).
+backups/
+
+# Local research data and thesis materials; keep the public repository to app
+# source and its README.
+database/
+data-collection/
+docs/
+Thesis paper/
+frontend/public/tutorial/
+load_ccis_archive.bat
+run_long_text_analysis.bat

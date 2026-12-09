@@ -1,0 +1,31 @@
+# Core backend. Install with: pip install -r requirements.txt
+Django>=5.2,<7.0
+djangorestframework>=3.16
+djangorestframework-simplejwt>=5.5
+django-cors-headers>=4.6
+numpy>=1.26
+# TF-IDF vectorisation: CountVectorizer counts into sparse matrices and
+# TfidfTransformer applies the smoothed IDF and L2 normalisation. The three
+# term-frequency variants are applied between the two by engine/tfidf/.
+scikit-learn>=1.4
+
+# MySQL driver. Not needed when DB_ENGINE=sqlite.
+mysqlclient>=2.2
+
+# Lexical preprocessing. Without spaCy the engine falls back to a regex
+# tokeniser and reports the degradation; install it for full accuracy:
+#   python -m spacy download en_core_web_sm
+spacy>=3.7
+
+# Semantic scoring (SBERT). Required for the hybrid and SBERT-only presets.
+#
+# It depends on PyTorch. The default PyPI wheel bundles CUDA and is several
+# gigabytes; this application only ever runs inference over short abstracts, so
+# the CPU build is the right one and is roughly a tenth of the size. Install it
+# first, or sentence-transformers will pull the CUDA build in:
+#
+#   pip install torch --index-url https://download.pytorch.org/whl/cpu
+#
+# Omitting both still leaves a working system: the lexical presets need nothing
+# beyond numpy, and hybrid degrades to lexical-only and says so.
+sentence-transformers>=3.0

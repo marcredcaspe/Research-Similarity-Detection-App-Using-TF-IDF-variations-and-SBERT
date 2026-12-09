@@ -1,0 +1,21 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+django = "*"
+django-cors-headers = "*"
+djangorestframework = "*"
+djangorestframework-simplejwt = "*"
+mysqlclient = "*"
+numpy = "*"
+scikit-learn = "*"
+sentence-transformers = "*"
+spacy = "*"
+nltk = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.13"
