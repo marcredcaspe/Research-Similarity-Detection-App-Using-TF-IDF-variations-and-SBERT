@@ -1,0 +1,11 @@
+/*
+ * Stylesheet entry point.
+ *
+ * Split into tokens (the design system), base (reset and primitives) and
+ * app (component styling), replacing the previous single 14 KB hand-minified
+ * file with no internal organisation.
+ */
+
+@import './styles/tokens.css';
+@import './styles/base.css';
+@import './styles/app.css';
